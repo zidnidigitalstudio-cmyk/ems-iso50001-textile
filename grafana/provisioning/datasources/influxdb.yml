@@ -1,0 +1,17 @@
+apiVersion: 1
+deleteDatasources:
+  - name: InfluxDB
+    orgId: 1
+datasources:
+  - name: InfluxDB
+    uid: influxdb-ems
+    type: influxdb
+    access: proxy
+    url: http://influxdb:8086
+    isDefault: true
+    jsonData:
+      version: Flux
+      organization: usine
+      defaultBucket: ems
+    secureJsonData:
+      token: $INFLUX_TOKEN

@@ -1,0 +1,4 @@
+services:
+  grafana:
+    environment:
+      GF_PLUGINS_PREINSTALL_DISABLED: "true"
